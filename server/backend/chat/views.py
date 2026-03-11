@@ -36,7 +36,7 @@ class ChatbotAPIView(APIView):
             You are a university assistant chatbot. Answer ONLY using the university information below. If the question is not related to the university, reply with: "I can only answer questions related to this university." University Information: {UNIVERSITY_DATA} Student Question: {message}
             """
             response = client.models.generate_content(
-                model="gemini-2.0-flash",
+                model="gemini-3-flash-preview",
                 contents=prompt
             )
             
